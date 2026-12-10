@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:47:54.972Z",
+  "generated_at": "2026-12-10T22:19:39.458Z",
   "series": {
     "MX": {
       "unemployment": {
@@ -7555,6 +7555,10 @@
           {
             "date": "2026-10-01",
             "value": 337.476
+          },
+          {
+            "date": "2026-11-01",
+            "value": 337.196
           }
         ]
       },
@@ -17168,8 +17172,7 @@
       "country": "Mexico",
       "label": "Menciones de cierre de negocios (MX)",
       "points": [],
-      "available": false,
-      "error": "This operation was aborted"
+      "available": false
     },
     {
       "key": "us_closures",
