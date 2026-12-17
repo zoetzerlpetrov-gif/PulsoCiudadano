@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:31:35.200Z",
+  "generated_at": "2026-12-17T12:46:52.481Z",
   "series": {
     "MX": {
       "unemployment": {
@@ -2789,6 +2789,10 @@
           {
             "date": "2026-09-01",
             "value": 105.00707303
+          },
+          {
+            "date": "2026-10-01",
+            "value": 113.23338471
           }
         ]
       },
@@ -3265,6 +3269,10 @@
           {
             "date": "2026-09-01",
             "value": 117.40019981
+          },
+          {
+            "date": "2026-10-01",
+            "value": 121.13613805
           }
         ]
       },
@@ -3741,6 +3749,10 @@
           {
             "date": "2026-09-01",
             "value": 101.06203538
+          },
+          {
+            "date": "2026-10-01",
+            "value": 119.75832344
           }
         ]
       },
@@ -4217,6 +4229,10 @@
           {
             "date": "2026-09-01",
             "value": 121.02863389
+          },
+          {
+            "date": "2026-10-01",
+            "value": 130.60401744
           }
         ]
       },
@@ -4693,6 +4709,10 @@
           {
             "date": "2026-09-01",
             "value": 134.7528458
+          },
+          {
+            "date": "2026-10-01",
+            "value": 137.25538461
           }
         ]
       },
@@ -5169,6 +5189,10 @@
           {
             "date": "2026-09-01",
             "value": 178.92760952
+          },
+          {
+            "date": "2026-10-01",
+            "value": 189.44546195
           }
         ]
       },
@@ -5645,6 +5669,10 @@
           {
             "date": "2026-09-01",
             "value": 115.21014566
+          },
+          {
+            "date": "2026-10-01",
+            "value": 120.9345206
           }
         ]
       }
@@ -17212,14 +17240,16 @@
       "country": "Mexico",
       "label": "Menciones de cierre de negocios (MX)",
       "points": [],
-      "available": false
+      "available": false,
+      "error": "fetch failed"
     },
     {
       "key": "us_closures",
       "country": "Estados Unidos",
       "label": "Menciones de cierre de tiendas (US)",
       "points": [],
-      "available": false
+      "available": false,
+      "error": "fetch failed"
     }
   ]
 }
