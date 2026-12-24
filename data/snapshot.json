@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T05:46:18.450Z",
+  "generated_at": "2026-12-24T13:38:17.888Z",
   "series": {
     "MX": {
       "unemployment": {
@@ -17248,16 +17248,14 @@
       "country": "Mexico",
       "label": "Menciones de cierre de negocios (MX)",
       "points": [],
-      "available": false,
-      "error": "fetch failed"
+      "available": false
     },
     {
       "key": "us_closures",
       "country": "Estados Unidos",
       "label": "Menciones de cierre de tiendas (US)",
       "points": [],
-      "available": false,
-      "error": "fetch failed"
+      "available": false
     }
   ]
 }
